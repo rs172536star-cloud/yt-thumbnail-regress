@@ -122,7 +122,8 @@ def main():
     a = ap.parse_args()
 
     expected = json.load(open(a.expected, encoding="utf-8"))
-    names = sorted(os.listdir(CASES))
+    all_names = sorted(os.listdir(CASES))
+    names = list(all_names)
     if a.only:
         names = [n for n in names if n in a.only]
     shutil.rmtree(a.work, ignore_errors=True)
@@ -133,7 +134,10 @@ def main():
     open(wrap, "w").write(WRAPPER)
 
     rows = []
-    for name in names:
+    # 入力は --only 指定時も全ケースを作業コピーに置く（描くのは names だけ）。
+    # distinct check は前回（epNN-1）の episode.json／numbers.json を読むため、
+    # 選んだケースだけ置くと前回比較の監査行が消えて偽の NG になる（2026-11-28 ep11 で実測）。
+    for name in all_names:
         d = os.path.join(cdir, name)
         os.makedirs(d)
         for f in CASE_FILES:
