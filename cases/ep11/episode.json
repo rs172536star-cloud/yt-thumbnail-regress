@@ -1,0 +1,23 @@
+{
+ "title": "傷病手当金は日額6,667円｜標準報酬月額の平均300,000円で計算、待期3日と保険料の落とし穴",
+ "pillar": 1,
+ "sources": [
+  {
+   "name": "協会けんぽ「病気やケガで会社を休んだとき（傷病手当金）｜健康保険の給付について｜よくあるご質問」",
+   "url": "https://www.kyoukaikenpo.or.jp/faq/benefit/002/"
+  }
+ ],
+ "source_date": "2026-11-27",
+ "thumbnail": {
+  "template": "A",
+  "lines": [
+   "病気やケガで休んだら",
+   "傷病手当金はいくら？"
+  ],
+  "value_key": "daily",
+  "value_fmt": "yen",
+  "value_label": "日額（標準報酬月額の平均300,000円）",
+  "char_expr": "exp_surprise",
+  "target": "病気やケガで会社を休むことになったとき、いくら出るのかを今すぐ知りたい会社員"
+ }
+}

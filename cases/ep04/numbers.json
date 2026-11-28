@@ -1,0 +1,59 @@
+{
+ "year": 2026,
+ "model_salary": 5000000,
+ "salary_300": 3000000,
+ "salary_600": 6000000,
+ "salary_700": 7000000,
+ "salary_deduction": 1440000,
+ "salary_deduction_add": 440000,
+ "salary_income": 3560000,
+ "social_total": 723136,
+ "basic_new": 1040000,
+ "basic_old": 680000,
+ "basic_diff": 360000,
+ "taxable_new": 1796000,
+ "taxable_old": 2156000,
+ "tax_new": 91600,
+ "tax_old": 120500,
+ "refund_extra": 28900,
+ "bracket_10_start": 1950000,
+ "basic_diff_part_5": 154000,
+ "basic_diff_part_10": 206000,
+ "saving_before_reconstruction": 28300,
+ "rate_10": 10,
+ "rate_5": 5,
+ "rate_20": 20,
+ "basic_new_300": 1040000,
+ "basic_old_300": 880000,
+ "basic_diff_300": 160000,
+ "tax_new_300": 26600,
+ "tax_old_300": 34800,
+ "diff_300": 8200,
+ "diff_600": 36800,
+ "basic_new_700": 670000,
+ "basic_old_700": 630000,
+ "basic_diff_700": 40000,
+ "tax_new_700": 276100,
+ "tax_old_700": 284300,
+ "diff_700": 8200,
+ "threshold_489": 4890000,
+ "resident_basic": 430000,
+ "rows": [
+  {
+   "income": "年収300万円",
+   "refund": 8200
+  },
+  {
+   "income": "年収500万円",
+   "refund": 28900
+  },
+  {
+   "income": "年収600万円",
+   "refund": 36800
+  },
+  {
+   "income": "年収700万円",
+   "refund": 8200
+  }
+ ]
+}

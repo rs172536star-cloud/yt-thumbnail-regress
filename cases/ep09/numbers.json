@@ -1,0 +1,46 @@
+{
+ "rate": 0.7,
+ "balance_main": 30000000,
+ "deduction_main": 210000,
+ "limit_certified": 45000000,
+ "max_certified": 315000,
+ "limit_zeh": 35000000,
+ "max_zeh": 245000,
+ "limit_shoene": 20000000,
+ "max_shoene": 140000,
+ "deduction_capped": 140000,
+ "period_years": 13,
+ "limit_certified_child": 50000000,
+ "max_certified_child": 350000,
+ "limit_zeh_child": 45000000,
+ "max_zeh_child": 315000,
+ "limit_shoene_child": 30000000,
+ "max_shoene_child": 210000,
+ "income_tax_model": 100000,
+ "excess_model": 110000,
+ "resident_cap": 97500,
+ "resident_used": 97500,
+ "total_used_model": 197500,
+ "unused_model": 12500,
+ "limit_diff": 25000000,
+ "income_limit": 20000000,
+ "area_min": 50,
+ "repay_min": 10,
+ "housing_table": [
+  {
+   "type": "認定住宅",
+   "limit": 45000000,
+   "max": 315000
+  },
+  {
+   "type": "ZEH水準省エネ住宅",
+   "limit": 35000000,
+   "max": 245000
+  },
+  {
+   "type": "省エネ基準適合住宅",
+   "limit": 20000000,
+   "max": 140000
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "title": "住宅ローン控除は年末残高×0.7%｜残高3,000万円なら年210,000円、性能で140,000円にもなる理由",
+ "pillar": 3,
+ "sources": [
+  {
+   "name": "国税庁タックスアンサー No.1211-1「住宅の新築等をし、令和4年以降に居住の用に供した場合（住宅借入金等特別控除）」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm"
+  },
+  {
+   "name": "国税庁タックスアンサー No.1225「住宅借入金等特別控除の対象となる住宅ローン等」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1225.htm"
+  },
+  {
+   "name": "国土交通省「認定長期優良住宅を取得したときに利用できる減税制度（住宅ローン減税）」",
+   "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk2_000022.html"
+  },
+  {
+   "name": "群馬県「個人住民税の住宅ローン控除について」",
+   "url": "https://www.pref.gunma.jp/site/tax/5414.html"
+  }
+ ],
+ "source_date": "2026-11-25",
+ "thumbnail": {
+  "template": "B",
+  "lines": [
+   "住宅ローン控除",
+   "残高3,000万円なら？"
+  ],
+  "value_fmt": "yen",
+  "pair": {
+   "left_key": "deduction_capped",
+   "left_label": "省エネ基準適合",
+   "right_key": "deduction_main",
+   "right_label": "ZEH水準"
+  },
+  "pair_pink": "left",
+  "pair_accent": "right",
+  "show_diff": false,
+  "char_expr": "exp_surprise",
+  "target": "住宅ローンを組んだ・組む会社員。年210,000円と140,000円の差が性能の段で決まることを知らない人"
+ }
+}

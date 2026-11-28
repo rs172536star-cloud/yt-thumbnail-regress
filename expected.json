@@ -1,0 +1,586 @@
+{
+ "meta": {
+  "source": "VM regress summary (thumbnail-fixes-20261128, new=rev4, 2026-11-28)",
+  "source_summary_sha256": "633c250f0ac8156df7c2356fbaa103e5efb706a7fcb4f86e5c6b7bb0c1c0a3a2",
+  "source_generated": "2026-11-28T04:56:32+00:00",
+  "repo_code_sha256": {
+   "common.py": "0275ddfeb888f79b167dc0e93fdaab1bf90acfd03faa6f9fc407ce69a2f88a98",
+   "gen_thumbnail.py": "fa12be4db4c1b86bf6e363b419562c7deae02a56df0c7093cff83152ddd88776",
+   "stamp_thumb_label.py": "3e5b45bb9215c0cf4de2adb8f4c97c1aaf97b3c3ef5cc42d96420ceecbb7886a",
+   "thumb_p4_prompt_template.md": "0bb06c167e844dce1f1e135e1202cc81dd7678307a2ddd4e2eeb780f2c08ae70"
+  },
+  "checks": [
+   "rc",
+   "audits",
+   "strokes(text/fs/sw/glyph_h/ratio_pct)",
+   "char placement"
+  ]
+ },
+ "cases": {
+  "ep02": {
+   "rc": 0,
+   "audits": [
+    "thumbnail audit: margin min=54px (1.4% of W), elems=5",
+    "thumbnail audit: OK"
+   ],
+   "strokes": [
+    {
+     "text": "iDeCoの上限が",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 207,
+     "ratio_pct": 9.66
+    },
+    {
+     "text": "約2.7倍に",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 204,
+     "ratio_pct": 9.8
+    },
+    {
+     "text": "62,000円",
+     "fs": 560,
+     "sw": 56,
+     "glyph_h": 561,
+     "ratio_pct": 9.98
+    }
+   ],
+   "char": []
+  },
+  "ep03": {
+   "rc": 0,
+   "audits": [
+    "thumbnail audit: margin min=54px (1.4% of W), elems=5",
+    "thumbnail audit: OK",
+    "thumbnail distinct check [WARN]: 前回と重なる要素: テンプレートが前回と同一"
+   ],
+   "strokes": [
+    {
+     "text": "12月31日まで",
+     "fs": 215,
+     "sw": 19,
+     "glyph_h": 195,
+     "ratio_pct": 9.74
+    },
+    {
+     "text": "2,000円で済むのはここまで",
+     "fs": 215,
+     "sw": 22,
+     "glyph_h": 229,
+     "ratio_pct": 9.61
+    },
+    {
+     "text": "77,197円",
+     "fs": 560,
+     "sw": 56,
+     "glyph_h": 561,
+     "ratio_pct": 9.98
+    }
+   ],
+   "char": []
+  },
+  "ep04": {
+   "rc": 0,
+   "audits": [
+    "thumbnail audit: margin min=54px (1.4% of W), elems=5",
+    "thumbnail audit: OK",
+    "thumbnail distinct check [WARN]: 前回と重なる要素: テンプレートが前回と同一"
+   ],
+   "strokes": [
+    {
+     "text": "12月の給料に",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 205,
+     "ratio_pct": 9.76
+    },
+    {
+     "text": "戻ってくるのは",
+     "fs": 215,
+     "sw": 19,
+     "glyph_h": 198,
+     "ratio_pct": 9.6
+    },
+    {
+     "text": "28,900円",
+     "fs": 560,
+     "sw": 56,
+     "glyph_h": 561,
+     "ratio_pct": 9.98
+    }
+   ],
+   "char": []
+  },
+  "ep05": {
+   "rc": 0,
+   "audits": [
+    "thumbnail audit: margin min=54px (1.4% of W), elems=5",
+    "thumbnail audit: OK",
+    "thumbnail distinct check [WARN]: 前回と重なる要素: テンプレートが前回と同一"
+   ],
+   "strokes": [
+    {
+     "text": "週20時間から",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 205,
+     "ratio_pct": 9.76
+    },
+    {
+     "text": "保険料がかかる",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 209,
+     "ratio_pct": 9.57
+    },
+    {
+     "text": "15,278円",
+     "fs": 560,
+     "sw": 56,
+     "glyph_h": 561,
+     "ratio_pct": 9.98
+    }
+   ],
+   "char": []
+  },
+  "ep06": {
+   "rc": 0,
+   "audits": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement [WARN]: キャラを省略（B型）: 可視高さ 605px < 下限 900px（494x605 @ x=1508）。制作は続行。キャラが必要なら文言・型を見直す",
+    "thumbnail audit: margin min=56px (1.5% of W), elems=9",
+    "thumbnail audit: OK",
+    "thumbnail distinct check: OK（主数字・見出し型・テンプレートとも前回と非重複）"
+   ],
+   "strokes": [
+    {
+     "text": "医療費控除は",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 205,
+     "ratio_pct": 9.76
+    },
+    {
+     "text": "10万円から？",
+     "fs": 215,
+     "sw": 19,
+     "glyph_h": 194,
+     "ratio_pct": 9.79
+    },
+    {
+     "text": "75,000円",
+     "fs": 310,
+     "sw": 31,
+     "glyph_h": 310,
+     "ratio_pct": 10.0
+    },
+    {
+     "text": "→",
+     "fs": 248,
+     "sw": 15,
+     "glyph_h": 154,
+     "ratio_pct": 9.74
+    },
+    {
+     "text": "100,000円",
+     "fs": 310,
+     "sw": 31,
+     "glyph_h": 310,
+     "ratio_pct": 10.0
+    },
+    {
+     "text": "総所得150万円の境目",
+     "fs": 130,
+     "sw": 6,
+     "glyph_h": 124,
+     "ratio_pct": 4.84
+    },
+    {
+     "text": "よく言われる境目",
+     "fs": 130,
+     "sw": 6,
+     "glyph_h": 124,
+     "ratio_pct": 4.84
+    }
+   ],
+   "char": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement [WARN]: キャラを省略（B型）: 可視高さ 605px < 下限 900px（494x605 @ x=1508）。制作は続行。キャラが必要なら文言・型を見直す"
+   ]
+  },
+  "ep07": {
+   "rc": 0,
+   "audits": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2864,1077)-(3707,2109) 843x1032px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=-26px",
+    "thumbnail audit: margin min=51px (1.3% of W), elems=5",
+    "thumbnail audit: OK",
+    "thumbnail distinct check: OK（主数字・見出し型・テンプレートとも前回と非重複）"
+   ],
+   "strokes": [
+    {
+     "text": "医療費控除との",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 205,
+     "ratio_pct": 9.76
+    },
+    {
+     "text": "境目はこの金額",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 205,
+     "ratio_pct": 9.76
+    },
+    {
+     "text": "188,000円",
+     "fs": 560,
+     "sw": 56,
+     "glyph_h": 561,
+     "ratio_pct": 9.98
+    }
+   ],
+   "char": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2864,1077)-(3707,2109) 843x1032px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=-26px"
+   ]
+  },
+  "ep08": {
+   "rc": 0,
+   "audits": [
+    "thumbnail audit: margin min=198px (5.2% of W), elems=1",
+    "thumbnail audit: OK",
+    "thumbnail distinct check: OK（主数字・見出し型・テンプレートとも前回と非重複）"
+   ],
+   "strokes": [
+    {
+     "text": "203,150円",
+     "fs": 680,
+     "sw": 68,
+     "glyph_h": 680,
+     "ratio_pct": 10.0
+    }
+   ],
+   "char": []
+  },
+  "ep09": {
+   "rc": 0,
+   "audits": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement [WARN]: キャラを省略（B型）: 可視高さ 611px < 下限 900px（499x611 @ x=1541）。制作は続行。キャラが必要なら文言・型を見直す",
+    "thumbnail audit: margin min=81px (2.1% of W), elems=8",
+    "thumbnail audit: OK",
+    "thumbnail distinct check: OK（主数字・見出し型・テンプレートとも前回と非重複）"
+   ],
+   "strokes": [
+    {
+     "text": "住宅ローン控除",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 204,
+     "ratio_pct": 9.8
+    },
+    {
+     "text": "残高3,000万円なら？",
+     "fs": 215,
+     "sw": 23,
+     "glyph_h": 232,
+     "ratio_pct": 9.91
+    },
+    {
+     "text": "140,000円",
+     "fs": 290,
+     "sw": 29,
+     "glyph_h": 290,
+     "ratio_pct": 10.0
+    },
+    {
+     "text": "→",
+     "fs": 232,
+     "sw": 14,
+     "glyph_h": 144,
+     "ratio_pct": 9.72
+    },
+    {
+     "text": "210,000円",
+     "fs": 290,
+     "sw": 29,
+     "glyph_h": 290,
+     "ratio_pct": 10.0
+    },
+    {
+     "text": "省エネ基準適合",
+     "fs": 130,
+     "sw": 6,
+     "glyph_h": 125,
+     "ratio_pct": 4.8
+    },
+    {
+     "text": "ZEH水準",
+     "fs": 130,
+     "sw": 6,
+     "glyph_h": 125,
+     "ratio_pct": 4.8
+    }
+   ],
+   "char": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement [WARN]: キャラを省略（B型）: 可視高さ 611px < 下限 900px（499x611 @ x=1541）。制作は続行。キャラが必要なら文言・型を見直す"
+   ]
+  },
+  "ep10": {
+   "rc": 0,
+   "audits": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2578,1074)-(3423,2109) 845x1035px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=298px",
+    "thumbnail audit: margin min=51px (1.3% of W), elems=5",
+    "thumbnail audit: OK",
+    "thumbnail distinct check: OK（主数字・見出し型・テンプレートとも前回と非重複）"
+   ],
+   "strokes": [
+    {
+     "text": "給与明細に新しい行",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 206,
+     "ratio_pct": 9.71
+    },
+    {
+     "text": "子ども・子育て支援金",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 205,
+     "ratio_pct": 9.76
+    },
+    {
+     "text": "345円",
+     "fs": 560,
+     "sw": 49,
+     "glyph_h": 491,
+     "ratio_pct": 9.98
+    }
+   ],
+   "char": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2578,1074)-(3423,2109) 845x1035px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=298px"
+   ]
+  },
+  "ep11": {
+   "rc": 0,
+   "audits": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2568,1074)-(3413,2109) 845x1035px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=288px",
+    "thumbnail audit: margin min=51px (1.3% of W), elems=5",
+    "thumbnail audit: OK",
+    "thumbnail distinct check [WARN]: 前回と重なる要素: テンプレートが前回と同一"
+   ],
+   "strokes": [
+    {
+     "text": "病気やケガで休んだら",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 208,
+     "ratio_pct": 9.62
+    },
+    {
+     "text": "傷病手当金はいくら？",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 206,
+     "ratio_pct": 9.71
+    },
+    {
+     "text": "6,667円",
+     "fs": 560,
+     "sw": 56,
+     "glyph_h": 561,
+     "ratio_pct": 9.98
+    }
+   ],
+   "char": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2568,1074)-(3413,2109) 845x1035px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=288px"
+   ]
+  },
+  "ep12": {
+   "rc": 0,
+   "audits": [
+    "char placement: removed cut fragment 937px at asset bbox (474, 785, 570, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2864,1077)-(3707,2109) 843x1032px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=-26px",
+    "thumbnail audit: margin min=51px (1.3% of W), elems=5",
+    "thumbnail audit: OK",
+    "thumbnail distinct check [WARN-STRONG]: 前回と重なる要素 2点（棚で見分けがつかない恐れ）: 見出しの末尾の型が前回と同一（…いくら？）／テンプレートが前回と同一"
+   ],
+   "strokes": [
+    {
+     "text": "ボーナス",
+     "fs": 215,
+     "sw": 19,
+     "glyph_h": 195,
+     "ratio_pct": 9.74
+    },
+    {
+     "text": "500,000円",
+     "fs": 560,
+     "sw": 56,
+     "glyph_h": 561,
+     "ratio_pct": 9.98
+    },
+    {
+     "text": "社会保険料はいくら？",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 206,
+     "ratio_pct": 9.71
+    }
+   ],
+   "char": [
+    "char placement: removed cut fragment 937px at asset bbox (474, 785, 570, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2864,1077)-(3707,2109) 843x1032px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=-26px"
+   ]
+  },
+  "sample-p1": {
+   "rc": 0,
+   "audits": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2698,1074)-(3543,2109) 845x1035px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=138px",
+    "thumbnail audit: margin min=51px (1.3% of W), elems=5",
+    "thumbnail audit: OK"
+   ],
+   "strokes": [
+    {
+     "text": "冬のボーナスから",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 207,
+     "ratio_pct": 9.66
+    },
+    {
+     "text": "引かれるのはこの金額",
+     "fs": 215,
+     "sw": 20,
+     "glyph_h": 205,
+     "ratio_pct": 9.76
+    },
+    {
+     "text": "76,250円",
+     "fs": 560,
+     "sw": 56,
+     "glyph_h": 561,
+     "ratio_pct": 9.98
+    }
+   ],
+   "char": [
+    "char placement: removed cut fragment 937px at asset bbox (82, 785, 178, 798) (detached from body within rows 0..798, touches cut row)",
+    "char placement: visible(vertical)=0.750 of asset (rows 0..799/1065), box=(2698,1074)-(3543,2109) 845x1035px, bottom=2109 = frame inner edge 2109 (diff 0), min clearance to text=138px"
+   ]
+  },
+  "sample-p2": {
+   "rc": 0,
+   "audits": [
+    "thumbnail audit: margin min=91px (2.4% of W), elems=6",
+    "thumbnail audit: OK",
+    "label zone audit: bright=0.000% (zone 2112x302px) OK"
+   ],
+   "strokes": [
+    {
+     "text": "年金、早くもらうか遅くもらうか",
+     "fs": 200,
+     "sw": 19,
+     "glyph_h": 191,
+     "ratio_pct": 9.95
+    },
+    {
+     "text": "60歳から受け取る",
+     "fs": 150,
+     "sw": 7,
+     "glyph_h": 143,
+     "ratio_pct": 4.9
+    },
+    {
+     "text": "75歳まで待つ",
+     "fs": 150,
+     "sw": 7,
+     "glyph_h": 142,
+     "ratio_pct": 4.93
+    },
+    {
+     "text": "76%",
+     "fs": 500,
+     "sw": 38,
+     "glyph_h": 384,
+     "ratio_pct": 9.9
+    },
+    {
+     "text": "184%",
+     "fs": 500,
+     "sw": 38,
+     "glyph_h": 384,
+     "ratio_pct": 9.9
+    }
+   ],
+   "char": []
+  },
+  "sample-p3": {
+   "rc": 0,
+   "audits": [
+    "thumbnail audit: margin min=92px (2.4% of W), elems=5",
+    "thumbnail audit: OK",
+    "label zone audit: bright=0.000% (zone 2112x302px) OK"
+   ],
+   "strokes": [
+    {
+     "text": "給与明細の",
+     "fs": 195,
+     "sw": 18,
+     "glyph_h": 186,
+     "ratio_pct": 9.68
+    },
+    {
+     "text": "この行って",
+     "fs": 195,
+     "sw": 18,
+     "glyph_h": 185,
+     "ratio_pct": 9.73
+    },
+    {
+     "text": "何のお金？",
+     "fs": 195,
+     "sw": 18,
+     "glyph_h": 186,
+     "ratio_pct": 9.68
+    }
+   ],
+   "char": []
+  },
+  "sample-p4": {
+   "rc": 0,
+   "audits": [
+    "char placement (P4): visible(vertical)=0.715 of asset (rows 0..762/1065), box=(2177,230)-(3789,2109), bottom=2109 vs frame inner edge 2109 (diff 0)",
+    "thumbnail audit: margin min=51px (1.3% of W), elems=4",
+    "thumbnail audit: OK",
+    "label zone audit: bright=0.000% (zone 2112x302px) OK"
+   ],
+   "strokes": [
+    {
+     "text": "年金って",
+     "fs": 260,
+     "sw": 24,
+     "glyph_h": 247,
+     "ratio_pct": 9.72
+    },
+    {
+     "text": "払い損なの？",
+     "fs": 260,
+     "sw": 24,
+     "glyph_h": 246,
+     "ratio_pct": 9.76
+    }
+   ],
+   "char": [
+    "char placement (P4): visible(vertical)=0.715 of asset (rows 0..762/1065), box=(2177,230)-(3789,2109), bottom=2109 vs frame inner edge 2109 (diff 0)"
+   ]
+  }
+ }
+}

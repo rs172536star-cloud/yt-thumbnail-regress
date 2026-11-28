@@ -1,0 +1,26 @@
+{
+ "title": "NISA 運用益100万円の税金203,150円が0円に｜iDeCoとの非課税の違い",
+ "pillar": 3,
+ "sources": [
+  {
+   "name": "金融庁 NISA特設ウェブサイト「NISAを知る」",
+   "url": "https://www.fsa.go.jp/policy/nisa2/about/index.html"
+  },
+  {
+   "name": "iDeCo公式サイト「iDeCoの特徴」",
+   "url": "https://www.ideco-koushiki.jp/guide/"
+  },
+  {
+   "name": "国税庁タックスアンサー No.1135「小規模企業共済等掛金控除」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm"
+  }
+ ],
+ "source_date": "2026-11-24",
+ "thumbnail": {
+  "template": "S",
+  "lines": [],
+  "value_key": "tax_normal",
+  "value_fmt": "yen",
+  "value_label": ""
+ }
+}

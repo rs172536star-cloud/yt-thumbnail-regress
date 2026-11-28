@@ -1,0 +1,21 @@
+{
+ "title": "（サンプル：sample-p4）",
+ "pillar": 4,
+ "sources": [
+  {
+   "name": "サンプル用ダミー出典「本番では一次資料名」",
+   "url": "https://example.invalid/"
+  }
+ ],
+ "source_date": "2026-11-28",
+ "thumbnail": {
+  "type": "P4",
+  "target": "（サンプル）年金は払うだけ損だと思っている若い会社員",
+  "bubble": [
+   "年金って",
+   "払い損なの？"
+  ],
+  "char_expr": "exp_surprise",
+  "char_share": 0.42
+ }
+}

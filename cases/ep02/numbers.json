@@ -1,0 +1,18 @@
+{
+ "old_cap": 23000,
+ "new_cap": 62000,
+ "cap_first": 75000,
+ "cap_third": 23000,
+ "increase_month": 39000,
+ "increase_year": 468000,
+ "model_salary": 8000000,
+ "saving_income_20": 95566,
+ "saving_resident": 46800,
+ "saving_total_20": 142366,
+ "saving_total_10": 94583,
+ "age_limit": 70,
+ "withdraw_age": 60,
+ "year_impl": 2026,
+ "year_income_effect": 2027,
+ "year_resident_effect": 2028
+}

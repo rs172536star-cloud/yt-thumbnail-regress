@@ -1,0 +1,18 @@
+{
+ "total_low": 1500000,
+ "total_high": 3000000,
+ "total_border": 2000000,
+ "rate_pct": 5,
+ "threshold_low": 75000,
+ "threshold_cap": 100000,
+ "pct_amount_high": 150000,
+ "medical_main": 120000,
+ "medical_high": 250000,
+ "deduction_low": 45000,
+ "deduction_same_high": 20000,
+ "deduction_high": 150000,
+ "deduction_cap": 2000000,
+ "supplement": 30000,
+ "deduction_with_supp": 15000,
+ "refund_tax5": 2250
+}

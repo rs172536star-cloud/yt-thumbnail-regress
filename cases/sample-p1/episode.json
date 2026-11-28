@@ -1,0 +1,24 @@
+{
+ "title": "（サンプル：sample-p1）",
+ "pillar": 1,
+ "sources": [
+  {
+   "name": "サンプル用ダミー出典「本番では一次資料名」",
+   "url": "https://example.invalid/"
+  }
+ ],
+ "source_date": "2026-11-28",
+ "thumbnail": {
+  "type": "P1",
+  "template": "A",
+  "target": "（サンプル）冬のボーナスの手取りを知りたい会社員",
+  "lines": [
+   "冬のボーナスから",
+   "引かれるのはこの金額"
+  ],
+  "value_key": "dummy_total",
+  "value_fmt": "yen",
+  "value_label": "サンプル用の見本値（実際の計算値ではない）",
+  "char_expr": "exp_surprise"
+ }
+}

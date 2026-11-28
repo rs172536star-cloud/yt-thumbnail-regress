@@ -1,0 +1,11 @@
+{
+ "std_avg": 300000,
+ "std_daily": 10000,
+ "daily": 6667,
+ "monthly_30": 200010,
+ "monthly_simple_two_thirds": 200000,
+ "wait_days": 3,
+ "start_day": 4,
+ "avg_months": 12,
+ "period_months": 18
+}

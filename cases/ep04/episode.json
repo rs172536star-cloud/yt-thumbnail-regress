@@ -1,0 +1,34 @@
+{
+ "title": "年末調整で12月に約28,900円戻る理由｜年収500万円・基礎控除104万円で計算し直す",
+ "pillar": 2,
+ "badge": "12月に精算",
+ "sources": [
+  {
+   "name": "国税庁「令和8年分 年末調整のしかた」",
+   "url": "https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/102.pdf"
+  },
+  {
+   "name": "国税庁 タックスアンサー No.1199「基礎控除」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1199.htm"
+  },
+  {
+   "name": "国税庁 タックスアンサー No.1410「給与所得控除」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm"
+  },
+  {
+   "name": "国税庁「年末調整がよくわかるページ（令和8年分）」",
+   "url": "https://www.nta.go.jp/users/gensen/nencho/index.htm"
+  }
+ ],
+ "source_date": "2026-11-20",
+ "thumbnail": {
+  "lines": [
+   "12月の給料に",
+   "戻ってくるのは"
+  ],
+  "template": "A",
+  "value_fmt": "yen",
+  "value_key": "refund_extra",
+  "value_label": "年収500万円モデルの上乗せ還付"
+ }
+}

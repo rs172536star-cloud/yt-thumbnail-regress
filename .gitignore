@@ -1,0 +1,11 @@
+# 生成画像・作業ディレクトリ・回帰出力はコミットしない
+*.png
+# 入力素材だけは例外として許可（キャラ画像・架空の見本書類）
+!cases/*/thumb_char.png
+!cases/*/dummy_payslip.png
+_work/
+out/
+__pycache__/
+*.pyc
+thumbnail*.png
+thumbnail_p4_prompt.txt

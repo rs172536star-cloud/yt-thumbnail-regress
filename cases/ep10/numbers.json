@@ -1,0 +1,49 @@
+{
+ "rate": 0.23,
+ "rate_self_pct": 0.115,
+ "std_monthly_main": 300000,
+ "total_monthly": 690,
+ "self_monthly": 345,
+ "company_monthly": 345,
+ "self_yearly": 4140,
+ "total_yearly": 8280,
+ "bonus_std": 500000,
+ "bonus_total": 1150,
+ "bonus_self": 575,
+ "kyoshutsu_rate": 0.36,
+ "kyoshutsu_monthly": 1080,
+ "child_total_monthly": 1770,
+ "start_month": 4,
+ "inc_200man": 2000000,
+ "trial_200": 192,
+ "inc_400man": 4000000,
+ "trial_400": 384,
+ "inc_600man": 6000000,
+ "trial_600": 575,
+ "inc_800man": 8000000,
+ "trial_800": 767,
+ "inc_1000man": 10000000,
+ "trial_1000": 959,
+ "income_table": [
+  {
+   "income": 2000000,
+   "monthly": 192
+  },
+  {
+   "income": 4000000,
+   "monthly": 384
+  },
+  {
+   "income": 6000000,
+   "monthly": 575
+  },
+  {
+   "income": 8000000,
+   "monthly": 767
+  },
+  {
+   "income": 10000000,
+   "monthly": 959
+  }
+ ]
+}

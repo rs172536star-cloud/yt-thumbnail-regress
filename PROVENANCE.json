@@ -1,0 +1,216 @@
+{
+ "code": {
+  "gen_thumbnail.py": {
+   "source_sha256": "566c564a120002a29be7c3da2067680a3aa1edac52f3e786d95c197dd2e3ce9d",
+   "repo_sha256": "fa12be4db4c1b86bf6e363b419562c7deae02a56df0c7093cff83152ddd88776",
+   "redacted": true
+  },
+  "common.py": {
+   "source_sha256": "ac734d793de2e5ae81f4b8bfab01e4e156ef1149e6dc821af32bdfff1c9bf807",
+   "repo_sha256": "0275ddfeb888f79b167dc0e93fdaab1bf90acfd03faa6f9fc407ce69a2f88a98",
+   "redacted": true
+  },
+  "stamp_thumb_label.py": {
+   "source_sha256": "7d163f4585d51e7d2cff39d3edc6c1caea0c465027af37c1eb7ecd6fe1ecb824",
+   "repo_sha256": "3e5b45bb9215c0cf4de2adb8f4c97c1aaf97b3c3ef5cc42d96420ceecbb7886a",
+   "redacted": true
+  },
+  "thumb_p4_prompt_template.md": {
+   "source_sha256": "0bb06c167e844dce1f1e135e1202cc81dd7678307a2ddd4e2eeb780f2c08ae70",
+   "repo_sha256": "0bb06c167e844dce1f1e135e1202cc81dd7678307a2ddd4e2eeb780f2c08ae70",
+   "redacted": false
+  }
+ },
+ "cases": {
+  "ep02": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "header_label",
+    "premise",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "263821d30fcecb64dc5b1c5a3d7e85dc88a7ba5a863fb8272b8213b687d54f24",
+   "numbers.json": "fb5efc7d4baa914c0aa67a5f4d08eda9f2df78da3a82388252ae308b0aba6731"
+  },
+  "ep03": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "header_label",
+    "premise",
+    "se_events",
+    "showdown",
+    "theme_id"
+   ],
+   "episode.json": "535cb60da54e4680ca161b13c6bce5a9a1d9f29bdf8c75c390bcf832b84cab08",
+   "numbers.json": "324989c41d469715e9b2cc3fb3ab38dd4bab73b9559e45336562439dfbe3ad4b"
+  },
+  "ep04": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "header_label",
+    "premise",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "d017254080077cef14eb169c5d38088aebd1db46676e5fcf0081d273a2670a6f",
+   "numbers.json": "c43a33ab0bfda0bb18de078e8fec8dab774f54e5fa9eb15139763bfb8bd2350e"
+  },
+  "ep05": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "header_label",
+    "hook",
+    "premise",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "96ad572c8b087ce6de4a1d7000e00a573170c4674cdd7f3471c8d0b746845207",
+   "numbers.json": "aa67db4484907c5189e86c25fbf5ff35cd6b3434238e169dff78f6333da6703c"
+  },
+  "ep06": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "header_label",
+    "hook",
+    "premise",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "1bfb4eee218f9fac43a7bdccf6eb50c401f3ccf5c8becb2ec1410eb4d19a2f39",
+   "numbers.json": "17d2193ddb9966c53e0868a46a6889e75118a94b781556b3f6f7d9260978b70d",
+   "thumb_char.png": "f1f1beefc46e5f942a988787331a1d2856baa7bf15facb48903c7d88ddc9cf19"
+  },
+  "ep07": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "header_label",
+    "hook",
+    "premise",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "0910e4c611b519f7ae37f51686aaf4f91ea109a7cd4a686df14df73052acbb27",
+   "numbers.json": "7cd61b82350647e1eeed3742c71c73ab72b9d8095018acf54302526a1a8011fd",
+   "thumb_char.png": "f1f1beefc46e5f942a988787331a1d2856baa7bf15facb48903c7d88ddc9cf19"
+  },
+  "ep08": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "header_label",
+    "hook",
+    "premise",
+    "real_object_scenes",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "5b420a61c3804b311b3c56d5b93f4270bc03c86b74ddf20b17041fdfcac717c1",
+   "numbers.json": "d4aa75ce6d79e611c3a4fc319e67f3e288f810196f1cf000cf0ef22965324ae6",
+   "thumb_char.png": "f1f1beefc46e5f942a988787331a1d2856baa7bf15facb48903c7d88ddc9cf19"
+  },
+  "ep09": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "handover_impl",
+    "header_label",
+    "hook",
+    "premise",
+    "real_object_scenes",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "9689b898f3259e4a0e3ce0670b2413eb39ace21d31a30e38b0c935313aa33135",
+   "numbers.json": "e7aa3cb525b16bc990eb4de3a01606f1b47015a457d5f8c2bd2064c1d974af3f",
+   "thumb_char.png": "f1f1beefc46e5f942a988787331a1d2856baa7bf15facb48903c7d88ddc9cf19"
+  },
+  "ep10": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "handover_impl",
+    "header_label",
+    "hook",
+    "premise",
+    "real_object_scenes",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "88fe8f4b3834b15c4bd9f0961b8cf4e34378146efab2fca64806b27bc7ae215c",
+   "numbers.json": "91291e5bc060264b85545db50642f281832d44befb3768ccabb958d66199502e",
+   "thumb_char.png": "f1f1beefc46e5f942a988787331a1d2856baa7bf15facb48903c7d88ddc9cf19"
+  },
+  "ep11": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "handover_impl",
+    "header_label",
+    "hook",
+    "premise",
+    "real_object_scenes",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "f9207db4c2f5280a18c95bd481133fe75d393b3d8f77911cb90866a3c9868bf6",
+   "numbers.json": "d14a486fcfc5ea27f5ef2999c6a6fe2f99e2810309929f3f51f55a8f321ae33c",
+   "thumb_char.png": "f1f1beefc46e5f942a988787331a1d2856baa7bf15facb48903c7d88ddc9cf19"
+  },
+  "ep12": {
+   "episode_keys_dropped": [
+    "bg",
+    "chapters",
+    "description_lead",
+    "handover_impl",
+    "header_label",
+    "premise",
+    "real_object_scenes",
+    "se_events",
+    "theme_id"
+   ],
+   "episode.json": "12e64b82d4d28337a7b767c06d18964b1f71cf5fea8ae1b50ca9c989c4404ca7",
+   "numbers.json": "d95708b11a7553bb4006d91225d9039e56edad9db01b4335d95d22b2e159b21f",
+   "thumb_char.png": "93602904e827ebe0b2f0a9fa1d49e70a8f333f00d60837e15ed2de2cbe9628f9"
+  },
+  "sample-p1": {
+   "episode_keys_dropped": [],
+   "episode.json": "94fe30dd7a6405bbdb038209789f070a0328189c3fe5a0107556c61dc7781c19",
+   "numbers.json": "0844d7f95713fac8395f9196f987d72dd1accfa3180d9e405c32a5ce56f4d86d",
+   "thumb_char.png": "f1f1beefc46e5f942a988787331a1d2856baa7bf15facb48903c7d88ddc9cf19"
+  },
+  "sample-p2": {
+   "episode_keys_dropped": [],
+   "episode.json": "bbdd2da748e337629248faebd216617bde3d7db8776e71051e3a442f30a1c041",
+   "numbers.json": "c9f5d2bd7a4a0d9d55696663b80798a196f02605dbc76470c27bd303c87e1d53"
+  },
+  "sample-p3": {
+   "episode_keys_dropped": [],
+   "episode.json": "70e669e1b3efa54e58fe278af5a428799f61c7ace7d27632b34840f97b7f2e47",
+   "numbers.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "dummy_payslip.png": "e48804fd0c7b58318d412d8fd493db74c7360e9788f2bfec1fcdc3c9fe0a7090"
+  },
+  "sample-p4": {
+   "episode_keys_dropped": [],
+   "episode.json": "2c27d0a51d912d556bfcce5261f01fde588967f28f77feca19bc6688d72ae826",
+   "numbers.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "thumb_char.png": "f1f1beefc46e5f942a988787331a1d2856baa7bf15facb48903c7d88ddc9cf19"
+  }
+ }
+}

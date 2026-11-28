@@ -1,0 +1,31 @@
+{
+ "title": "セルフメディケーション税制は市販薬12,000円超で控除｜30,000円買えば控除18,000円、医療費控除との境目は188,000円",
+ "pillar": 3,
+ "sources": [
+  {
+   "name": "国税庁タックスアンサー No.1129「特定一般用医薬品等購入費を支払ったとき（医療費控除の特例）【セルフメディケーション税制】」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1129.htm"
+  },
+  {
+   "name": "国税庁タックスアンサー No.1131「セルフメディケーション税制と通常の医療費控除との選択適用」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1131.htm"
+  },
+  {
+   "name": "国税庁タックスアンサー No.1120「医療費を支払ったとき（医療費控除）」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm"
+  }
+ ],
+ "source_date": "2026-11-23",
+ "thumbnail": {
+  "template": "A",
+  "target": "今年、対象の市販薬を12,000円超買い、健診や予防接種を受けた会社員",
+  "lines": [
+   "医療費控除との",
+   "境目はこの金額"
+  ],
+  "value_fmt": "yen",
+  "char_expr": "exp_surprise",
+  "value_key": "crossover_total",
+  "value_label": "特例の上限88,000円を超える境目"
+ }
+}

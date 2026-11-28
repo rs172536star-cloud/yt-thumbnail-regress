@@ -1,0 +1,38 @@
+{
+ "title": "106万円の壁は消えた｜残った条件は週20時間だけ、時給1,200円で手取りはいくら変わる？",
+ "pillar": 2,
+ "badge": "2026年10月に撤廃",
+ "sources": [
+  {
+   "name": "厚生労働省「社会保険適用拡大特設サイト 適用拡大 Q&A」",
+   "url": "https://www.mhlw.go.jp/tekiyoukakudai/qa/"
+  },
+  {
+   "name": "厚生労働省「年金制度の仕組みと考え方 第9 被用者保険の適用拡大」",
+   "url": "http://www.mhlw.go.jp/stf/nenkin_shikumi_009.html"
+  },
+  {
+   "name": "日本年金機構「短時間労働者に対する健康保険・厚生年金保険の適用拡大」",
+   "url": "https://www.nenkin.go.jp/tokusetsu/tekiyokakudai.html"
+  },
+  {
+   "name": "協会けんぽ東京支部「2026年度の健康保険料率等について」",
+   "url": "https://www.kyoukaikenpo.or.jp/shibu/tokyo/public_relations/e-mail_magazine/473.html"
+  },
+  {
+   "name": "厚生労働省「令和8年度の雇用保険料率について」",
+   "url": "https://jsite.mhlw.go.jp/yamagata-roudoukyoku/koyouhoken-20260316.html"
+  }
+ ],
+ "source_date": "2026-11-21",
+ "thumbnail": {
+  "lines": [
+   "週20時間から",
+   "保険料がかかる"
+  ],
+  "template": "A",
+  "value_fmt": "yen",
+  "value_key": "social_20",
+  "value_label": "時給1,200円モデルの保険料（月額・本人負担）"
+ }
+}

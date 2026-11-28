@@ -1,0 +1,18 @@
+{
+ "gain_main": 1000000,
+ "tax_normal": 203150,
+ "nisa_tax": 0,
+ "saving_main": 203150,
+ "gain_alt": 500000,
+ "tax_alt": 101575,
+ "tax_rate": 20.315,
+ "annual_tsumitate": 1200000,
+ "annual_growth": 2400000,
+ "annual_total": 3600000,
+ "lifetime_total": 18000000,
+ "lifetime_growth": 12000000,
+ "ideco_monthly": 20000,
+ "ideco_annual": 240000,
+ "ideco_deduction": 240000,
+ "lock_age": 60
+}

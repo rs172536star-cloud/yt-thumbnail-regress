@@ -1,0 +1,28 @@
+{
+ "title": "（サンプル：sample-p3）",
+ "pillar": 1,
+ "sources": [
+  {
+   "name": "サンプル用ダミー出典「本番では一次資料名」",
+   "url": "https://example.invalid/"
+  }
+ ],
+ "source_date": "2026-11-28",
+ "thumbnail": {
+  "type": "P3",
+  "target": "（サンプル）給与明細に増えた行が何か分からない会社員",
+  "lines": [
+   "給与明細の",
+   "この行って",
+   "何のお金？"
+  ],
+  "doc_image": "dummy_payslip.png",
+  "highlight": [
+   1040,
+   586,
+   1920,
+   658
+  ],
+  "doc_share": 0.65
+ }
+}

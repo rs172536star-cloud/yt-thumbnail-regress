@@ -1,0 +1,33 @@
+{
+ "title": "iDeCo上限が月23,000円→62,000円に｜増枠分だけで節税はいくら増える？",
+ "pillar": 3,
+ "badge": "令和8年12月施行",
+ "sources": [
+  {
+   "name": "厚生労働省「令和8年12月から iDeCoがパワーアップします!」（制度改正チラシ）",
+   "url": "https://www.mhlw.go.jp/web_magazine/column/20261020.html"
+  },
+  {
+   "name": "厚生労働省「2025年の制度改正／確定拠出年金制度の拠出限度額」",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/kyoshutsu/2025kaisei.html"
+  },
+  {
+   "name": "国税庁 タックスアンサー No.1135「小規模企業共済等掛金控除」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm"
+  },
+  {
+   "name": "iDeCo公式サイト（国民年金基金連合会）「制度改正について」"
+  }
+ ],
+ "source_date": "2026-11-18",
+ "thumbnail": {
+  "template": "A",
+  "lines": [
+   "iDeCoの上限が",
+   "約2.7倍に"
+  ],
+  "value_key": "new_cap",
+  "value_fmt": "yen",
+  "value_label": "新しい月額上限（企業年金なし）"
+ }
+}

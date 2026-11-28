@@ -1,0 +1,29 @@
+{
+ "title": "（サンプル：sample-p2）",
+ "pillar": 4,
+ "sources": [
+  {
+   "name": "サンプル用ダミー出典「本番では一次資料名」",
+   "url": "https://example.invalid/"
+  }
+ ],
+ "source_date": "2026-11-28",
+ "thumbnail": {
+  "type": "P2",
+  "target": "（サンプル）年金を何歳から受け取るか迷っている人",
+  "lines": [
+   "年金、早くもらうか遅くもらうか"
+  ],
+  "before": {
+   "label": "60歳から受け取る",
+   "key": "rate_60",
+   "fmt": "ipct"
+  },
+  "after": {
+   "label": "75歳まで待つ",
+   "key": "rate_75",
+   "fmt": "ipct"
+  },
+  "show_diff": false
+ }
+}

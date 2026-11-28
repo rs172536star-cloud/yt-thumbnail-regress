@@ -1,0 +1,31 @@
+{
+ "title": "給与明細の新しい行『子ども・子育て支援金』｜標準報酬月額30万円なら本人月345円、明細で答え合わせ",
+ "pillar": 1,
+ "sources": [
+  {
+   "name": "協会けんぽ「協会けんぽの子ども・子育て支援金率について」",
+   "url": "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/003/"
+  },
+  {
+   "name": "こども家庭庁「子ども・子育て支援金制度について」",
+   "url": "https://www.cfa.go.jp/policies/kodomokosodateshienkinseido"
+  },
+  {
+   "name": "協会けんぽ「納入告知書同封チラシ4月号（Q&A：子ども・子育て支援金と拠出金）」",
+   "url": "https://www.kyoukaikenpo.or.jp/shibu/fukushima/assets/%E7%B4%8D%E5%85%A5%E5%91%8A%E7%9F%A5%E6%9B%B8%E5%90%8C%E5%B0%81%E3%83%81%E3%83%A9%E3%82%B74%E6%9C%88%E5%8F%B7_web%E7%94%A8_1.pdf"
+  }
+ ],
+ "source_date": "2026-11-26",
+ "thumbnail": {
+  "char_expr": "exp_surprise",
+  "lines": [
+   "給与明細に新しい行",
+   "子ども・子育て支援金"
+  ],
+  "target": "給与明細に増えた新しい行の正体と自分の金額を知りたい会社員",
+  "template": "A",
+  "value_fmt": "yen",
+  "value_key": "self_monthly",
+  "value_label": "本人の月額（標準報酬月額30万円）"
+ }
+}

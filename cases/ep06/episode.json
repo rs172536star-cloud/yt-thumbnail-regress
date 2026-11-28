@@ -1,0 +1,38 @@
+{
+ "title": "医療費控除は10万円から、は半分ウソ｜総所得150万円なら境目は75,000円、医療費12万円で控除45,000円",
+ "pillar": 3,
+ "badge": "確定申告で申請",
+ "sources": [
+  {
+   "name": "国税庁タックスアンサー No.1120「医療費を支払ったとき（医療費控除）」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm"
+  },
+  {
+   "name": "国税庁タックスアンサー No.2260「所得税の税率」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm"
+  }
+ ],
+ "source_date": "2026-11-22",
+ "thumbnail": {
+  "template": "B",
+  "target": "総所得金額等が200万円未満で、今年医療費を払った会社員とその家族",
+  "lines": [
+   "医療費控除は",
+   "10万円から？"
+  ],
+  "value_fmt": "yen",
+  "pair_arrow": true,
+  "pair_pink": "right",
+  "pair_accent": "left",
+  "show_diff": false,
+  "char_expr": "exp_surprise",
+  "pair": {
+   "left_key": "threshold_low",
+   "left_label": "総所得150万円の境目",
+   "right_key": "threshold_cap",
+   "right_label": "よく言われる境目"
+  },
+  "value_key": "threshold_low",
+  "value_label": "境目は低い方（国税庁 No.1120）"
+ }
+}

@@ -1,0 +1,50 @@
+# サムネイル回帰（常設）。workflow_dispatch で起動し、NG ならジョブを fail させる。
+# 成果物は summary.json / summary.txt のみ（描画画像は含めない）。
+# 描画環境は VM（Ubuntu 24.04 の apt 版 Python/Pillow/numpy/fonts-noto-cjk）に揃えるため、
+# ランナーを ubuntu-24.04 に固定し、pip ではなく apt のパッケージを使う。
+name: thumbnail-regress
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "指定ケースだけ描く（空白区切り。空なら全件）"
+        required: false
+        default: ""
+permissions:
+  contents: read
+jobs:
+  regress:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install system packages (same as VM)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends python3-pil python3-numpy fonts-noto-cjk >/dev/null
+          dpkg-query -W python3-pil python3-numpy fonts-noto-cjk libfreetype6 libraqm0
+      - name: Run regress
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then
+            /usr/bin/python3 -I regress/run_regress.py --work "$RUNNER_TEMP/work" --out out --only $ONLY
+          else
+            /usr/bin/python3 -I regress/run_regress.py --work "$RUNNER_TEMP/work" --out out
+          fi
+      - name: Job summary
+        if: always()
+        run: |
+          if [ -f out/summary.txt ]; then
+            { echo '```'; cat out/summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: regress-summary
+          path: |
+            out/summary.json
+            out/summary.txt
+          if-no-files-found: warn
+          retention-days: 30

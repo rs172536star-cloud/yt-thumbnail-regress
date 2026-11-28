@@ -1,0 +1,34 @@
+{
+ "title": "ふるさと納税、自己負担2,000円で済む年間の上限は？所得割30万円なら約77,197円",
+ "pillar": 3,
+ "badge": "12月31日が期限",
+ "sources": [
+  {
+   "name": "総務省「ふるさと納税のしくみ｜税金の控除について」",
+   "url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html"
+  },
+  {
+   "name": "総務省「ふるさと納税のしくみ｜ふるさと納税の概要」",
+   "url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/about.html"
+  },
+  {
+   "name": "総務省「よくある質問｜ふるさと納税ポータル」",
+   "url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/faq/"
+  },
+  {
+   "name": "国税庁 タックスアンサー No.1155「寄附金控除」",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1155.htm"
+  }
+ ],
+ "source_date": "2026-11-19",
+ "thumbnail": {
+  "lines": [
+   "12月31日まで",
+   "2,000円で済むのはここまで"
+  ],
+  "template": "A",
+  "value_fmt": "yen",
+  "value_key": "limit_total",
+  "value_label": "年間の寄附上限（所得割30万円のモデル）"
+ }
+}
